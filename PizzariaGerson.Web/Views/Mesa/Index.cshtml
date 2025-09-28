@@ -1,0 +1,15 @@
+﻿@model IEnumerable<PizzariaGerson.Web.Models.Mesa>
+
+@{
+    ViewData["Title"] = "Index";
+}
+
+<h1>Index</h1>
+
+<p>
+    <a asp-action="Nova">Cadastrar Nova Mesa</a>
+</p>
+
+
+<partial name="_lista" model="Model"></partial>
+

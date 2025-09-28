@@ -1,0 +1,59 @@
+﻿@{
+    ViewData["Title"] = "Sistema PizzariaGerson";
+}
+
+<div class="text-center">
+    <h1 class="display-4">🍕 PizzariaGerson</h1>
+    <p class="lead">Sistema de Gestão para Pizzarias</p>
+    <hr>
+    
+    <div class="row mt-4">
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">🪑 Mesas</h5>
+                    <p class="card-text">Gerencie o status das mesas (Livre, Ocupada, Reservada)</p>
+                    <a href="/Mesa" class="btn btn-primary">Gerenciar Mesas</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">👥 Clientes</h5>
+                    <p class="card-text">Cadastre e busque clientes por CPF</p>
+                    <a href="/cliente/novo" class="btn btn-primary">Gerenciar Clientes</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">📋 Pedidos</h5>
+                    <p class="card-text">Crie e gerencie pedidos dos clientes</p>
+                    <a href="/Pedido" class="btn btn-primary">Gerenciar Pedidos</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">💰 Contas</h5>
+                    <p class="card-text">Feche contas e calcule totais</p>
+                    <a href="/Pedido" class="btn btn-primary">Fechar Contas</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="mt-4">
+        <h3>🎯 Funcionalidades do Sistema</h3>
+        <ul class="list-unstyled">
+            <li>✅ Controle de mesas em tempo real</li>
+            <li>✅ Cadastro de clientes com validação de CPF</li>
+            <li>✅ Gestão completa de pedidos</li>
+            <li>✅ Cálculo automático de totais</li>
+            <li>✅ API REST para integração</li>
+        </ul>
+    </div>
+</div>

@@ -1,0 +1,12 @@
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/bin/Debug/net9.0/PizzariaGerson.Entidades.deps.json
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/bin/Debug/net9.0/PizzariaGerson.Entidades.dll
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/bin/Debug/net9.0/PizzariaGerson.Entidades.pdb
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.GeneratedMSBuildEditorConfig.editorconfig
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.AssemblyInfoInputs.cache
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.AssemblyInfo.cs
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.csproj.CoreCompileInputs.cache
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.sourcelink.json
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.dll
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/refint/PizzariaGerson.Entidades.dll
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/PizzariaGerson.Entidades.pdb
+/Users/gustalhe/git/BarDoKBecao/PizzariaGerson.Entidades/obj/Debug/net9.0/ref/PizzariaGerson.Entidades.dll

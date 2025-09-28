@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PizzariaGerson.Entidades\PizzariaGerson.Entidades.csproj" />
+    <ProjectReference Include="..\PizzariaGerson.Infra\PizzariaGerson.Infra.csproj" />
+  </ItemGroup>
+
+</Project>

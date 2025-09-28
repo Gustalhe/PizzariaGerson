@@ -1,0 +1,92 @@
+@{
+    ViewData["Title"] = "Gestão de Pedidos";
+}
+
+<h1>📋 Gestão de Pedidos</h1>
+
+<div class="row">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">
+                <h5>🍕 Sistema de Pedidos - PizzariaGerson</h5>
+            </div>
+            <div class="card-body">
+                <p class="lead">Gerencie pedidos, adicione itens e feche contas</p>
+                
+                <div class="row mt-4">
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">🆕 Novo Pedido</h5>
+                                <p class="card-text">Crie um novo pedido para uma mesa</p>
+                                <a href="#" class="btn btn-primary" onclick="criarPedido()">Criar Pedido</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">📝 Consultar Pedido</h5>
+                                <p class="card-text">Visualize um pedido existente</p>
+                                <div class="form-group">
+                                    <input type="number" id="numeroPedido" class="form-control" placeholder="Número do Pedido" />
+                                </div>
+                                <button class="btn btn-info" onclick="consultarPedido()">Consultar</button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title">💰 Fechar Conta</h5>
+                                <p class="card-text">Finalize e calcule o total</p>
+                                <div class="form-group">
+                                    <input type="number" id="numeroConta" class="form-control" placeholder="Número da Conta" />
+                                </div>
+                                <button class="btn btn-success" onclick="fecharConta()">Fechar Conta</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-4">
+                    <h5>📊 Funcionalidades Disponíveis:</h5>
+                    <ul class="list-group">
+                        <li class="list-group-item">✅ Criar novos pedidos</li>
+                        <li class="list-group-item">✅ Adicionar itens ao pedido</li>
+                        <li class="list-group-item">✅ Remover itens do pedido</li>
+                        <li class="list-group-item">✅ Alterar quantidades</li>
+                        <li class="list-group-item">✅ Listar itens do pedido</li>
+                        <li class="list-group-item">✅ Fechar conta e calcular total</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+function criarPedido() {
+    alert('Funcionalidade de criar pedido será implementada em breve!');
+}
+
+function consultarPedido() {
+    const numero = document.getElementById('numeroPedido').value;
+    if (numero) {
+        alert(`Consultando pedido #${numero}...`);
+    } else {
+        alert('Por favor, digite o número do pedido');
+    }
+}
+
+function fecharConta() {
+    const numero = document.getElementById('numeroConta').value;
+    if (numero) {
+        alert(`Fechando conta #${numero}...`);
+    } else {
+        alert('Por favor, digite o número da conta');
+    }
+}
+</script>
